@@ -22,8 +22,9 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="grain" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+  <div id="top" aria-hidden="true"></div>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <a class="brand" href="#top" aria-label="Jibrael Hanif, back to top">
       <span class="brand-mark"><span>J</span><span>H</span><i></i></span>
       <span class="brand-label">JIBRAEL <b>HANIF</b></span>
@@ -60,10 +61,16 @@
       </div>
 
       <div class="hero-showcase" aria-label="Featured engineering projects">
+        <article class="hero-project hero-nfc">
+          <div class="hero-project-label"><span>PHYSICAL ELECTRONICS</span><span>ASSEMBLED + ELECTRICALLY TESTED</span></div>
+          <h2>NFC Pocket Profile PCB</h2>
+          <p>A custom two-layer board with an integrated NFC tag IC and antenna design. Its buzzer sounds when powered; phone detection and the intended portfolio link remain unverified.</p>
+          <a class="hero-secondary-link" href="#project-nfc">Explore the PCB project <span aria-hidden="true">↓</span></a>
+        </article>
         <article class="hero-project hero-iems">
-          <div class="hero-project-label"><span>EMBEDDED SOFTWARE / 2026</span><span>CODE + SIMULATION</span></div>
+          <div class="hero-project-label"><span>EMBEDDED SOFTWARE</span><span>CODE + SIMULATION</span></div>
           <h2>Intelligent Energy Management System</h2>
-          <p>Controller software that allocates simulated solar, battery, facility, EV, and grid demand by priority. The 3,000 W EV load is a model input—not physical power hardware.</p>
+          <p>Independently programmed controller software for simulated solar, battery, facility, EV, and grid scenarios. The 3,000 W EV demand is a model input, not physical power transfer.</p>
           <div class="hero-system-map" aria-label="Conceptual system flow: simulated energy sources and loads inform controller decisions">
             <div class="system-inputs"><span>Solar</span><span>Battery</span><span>Grid</span></div>
             <span class="system-arrow" aria-hidden="true">↓</span>
@@ -76,12 +83,6 @@
             <a href="#project-iems">Project notes <span aria-hidden="true">↓</span></a>
           </div>
         </article>
-        <article class="hero-project hero-nfc">
-          <div class="hero-project-label"><span>PHYSICAL ELECTRONICS</span><span>ASSEMBLED + TESTED</span></div>
-          <h2>NFC Pocket Profile PCB</h2>
-          <p>A custom two-layer board combining an NFC tag, loop antenna, and QR backup, designed to direct visitors to this portfolio.</p>
-          <a class="hero-secondary-link" href="#project-nfc">Explore the PCB project <span aria-hidden="true">↓</span></a>
-        </article>
       </div>
     </section>
 
@@ -89,27 +90,29 @@
       <div class="section-heading reveal"><h2 id="projectsTitle">Projects</h2><span class="section-line"></span></div>
       <div class="project-grid">
         <article class="project-card featured-project reveal" id="project-nfc">
-          <div class="project-topline"><span>HARDWARE / PCB</span><span class="project-state"><i></i> ASSEMBLED + TESTED</span></div>
+          <div class="project-topline"><span>HARDWARE / PCB</span><span class="project-state"><i></i> ASSEMBLED + ELECTRICALLY TESTED</span></div>
           <div class="featured-layout">
             <div class="project-copy">
-              <h3>NFC Pocket Profile<span class="project-title-spark">.</span></h3>
-              <p>A custom two-layer PCB designed for 13.56 MHz NFC, with a board-mounted loop antenna. The pocket profile card pairs physical electronics work with this portfolio and includes a QR-code backup.</p>
-              <div class="tags"><span>Fusion Electronics</span><span>Two-layer PCB</span><span>Antenna layout</span><span>Assembly</span><span>Testing</span></div>
+              <h3>NFC Pocket Profile PCB<span class="project-title-spark">.</span></h3>
+              <p>A custom two-layer PCB designed in Fusion Electronics, with an integrated NFC tag IC and 13.56 MHz antenna design. The board is assembled and electrically tested; the buzzer sounds when powered. NFC detection and the intended portfolio link are not yet verified.</p>
+              <div class="tags"><span>Fusion Electronics</span><span>Two-layer PCB</span><span>NFC tag IC</span><span>Antenna layout</span><span>Assembly + testing</span></div>
             </div>
             <div class="nfc-spec-panel" aria-label="NFC PCB design details">
               <div><span>DESIGN</span><strong>Two-layer PCB</strong></div>
-              <div><span>FREQUENCY</span><strong>13.56 MHz NFC</strong></div>
-              <div><span>ANTENNA</span><strong>PCB loop layout</strong></div>
-              <div><span>ACCESS</span><strong>NFC + QR backup</strong></div>
-              <small>Design summary, not a photograph or measurement.</small>
+              <div><span>ANTENNA</span><strong>Integrated 13.56 MHz design</strong></div>
+              <div><span>TAG IC</span><strong>Part number pending BOM check</strong></div>
+              <div><span>BACKUP</span><strong>QR code</strong></div>
+              <small>Design frequency is not a measured resonance; no phone detection or URL write has been verified.</small>
             </div>
           </div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
               <div><h4>Objective</h4><p>Connect a pocket-sized physical profile card to a digital portfolio while bringing PCB design, NFC, fabrication, and a protective sleeve together in one project.</p></div>
-              <div><h4>Design and build</h4><p>The workflow includes component selection, schematic capture and two-layer layout in Fusion Electronics, a 13.56 MHz loop antenna, fabrication, surface-mount assembly, and a 3D-printable sleeve.</p></div>
-              <div><h4>Testing and limits</h4><p>The board is assembled and tested. Specific test setup, measurements, NFC read/write results, and buzzer operation are not represented here as verified results.</p></div>
+              <div><h4>Design and build</h4><p>The workflow includes component selection, schematic capture, two-layer layout in Fusion Electronics, an integrated 13.56 MHz antenna design, fabrication, physical assembly, and a QR-code backup.</p></div>
+              <div><h4>Electrical testing</h4><p>Electrical testing was performed, and the installed buzzer sounds when powered. This does not establish that the buzzer responds to NFC activity.</p></div>
+              <div><h4>NFC verification</h4><p>Phone detection has not been attempted, and the portfolio URL has not been successfully written or verified. The exact NFC tag IC part number still needs BOM verification; antenna resonance has not been measured.</p></div>
+              <div><h4>Evidence to add</h4><p>Front and back PCB photos, schematic, board layout, BOM, and a phone demonstration after NFC writing and detection are verified.</p></div>
             </div>
           </details>
           <div class="project-footer"><span>PCB design → assembly → test</span><a href="#contact">Ask me about the build <span aria-hidden="true">↗</span></a></div>
@@ -119,7 +122,7 @@
           <div class="project-topline"><span>SOFTWARE / ENERGY</span><span>CODE + SIMULATION</span></div>
           <div class="mini-art iems-art" aria-hidden="true"><span>SIMULATED INPUTS</span><strong>PRIORITY CONTROL</strong><span>GRID SCENARIOS</span></div>
           <h3>Intelligent Energy Management System</h3>
-          <p>Arduino Uno R4 WiFi and C++ control software for simulated solar, facility demand, battery storage, EV charging, and grid interaction. Up to 3,000 W is a simulated EV-demand value, not physical power transfer.</p>
+          <p>Independently programmed C++ controller software for an Arduino Uno R4 WiFi, evaluated with simulated solar generation, battery thresholds, facility and EV demand, and grid scenarios. Up to 3,000 W is simulated demand; no physical power-transfer testing was performed.</p>
           <div class="tags"><span>Arduino Uno R4 WiFi</span><span>C++</span><span>Priority logic</span><span>Battery thresholds</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
@@ -136,12 +139,12 @@
           <div class="project-topline"><span>EMBEDDED SYSTEMS</span><span>COMPLETED · PARTNER PROJECT</span></div>
           <div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>12<span>:</span>48<span class="clock-sec">:06</span></div><small>ATMEGA4809 / 2024</small></div></div>
           <h3>ATmega4809 Digital Clock</h3>
-          <p>A partner/course build with clock, stopwatch, timer, buzzer/SOS, ADC features, and physical display and control interfaces.</p>
+          <p>A collaborative clock project with stopwatch, timer, buzzer/SOS, ADC features, and physical display and control interfaces.</p>
           <div class="tags"><span>Embedded C</span><span>ATmega4809</span><span>Lab debugging</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>My contribution</h4><p>This was collaborative work. My work included assembling and soldering hardware and programming functionality in embedded C.</p></div>
+              <div><h4>My contribution</h4><p>This was collaborative work. Contributions included hardware assembly, soldering, some embedded C programming, and calculations.</p></div>
               <div><h4>Build and debug</h4><p>Clock, stopwatch, timer, buzzer/SOS, ADC-related features, and physical controls were part of the project. Testing and debugging used an oscilloscope, multimeter, function generator, and LTspice.</p></div>
             </div>
           </details>
@@ -150,14 +153,13 @@
         <article class="project-card secondary-project reveal" id="project-avr">
           <div class="project-topline"><span>REGISTER-LEVEL I/O</span><span>COURSE PROJECT</span></div>
           <div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>AVR <span>I/O</span></div><small>PORTC / PORTD</small></div></div>
-          <h3>AVR128DB48 Interrupt Interface</h3>
-          <p>A course project using AVR Assembly to process keypad input and drive LEDs through direct GPIO and interrupt handling.</p>
-          <div class="tags"><span>AVR Assembly</span><span>GPIO</span><span>Interrupts</span></div>
+          <h3>AVR128DB48 Exercises</h3>
+          <p>Microcontroller programming exercises involving wiring, digital logic, and communication.</p>
+          <div class="tags"><span>AVR128DB48</span><span>Programming</span><span>Logic + communication</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>Objective</h4><p>Build an interrupt-driven interface that responds to keypad input and controls LED output.</p></div>
-              <div><h4>Implementation</h4><p>Used AVR Assembly and register-level configuration for PORTC/PORTD, GPIO, and interrupt behavior.</p></div>
+              <div><h4>Course exercises</h4><p>Worked with microcontroller programming, wiring, logic, and communication exercises using the AVR128DB48.</p></div>
             </div>
           </details>
         </article>
@@ -166,7 +168,7 @@
           <div class="project-topline"><span>SOFTWARE / DATA STRUCTURES</span><span>COURSE PROJECT</span></div>
           <div class="mini-art energy-art" aria-hidden="true"><svg viewBox="0 0 320 150" fill="none"><path d="M30 30h260v90H30zm45 0v90m45-90v90m45-90v90m45-90v90m45-90v90M30 75h260" stroke="#72e4e0" stroke-width="2"/><circle cx="52" cy="52" r="7" fill="#b8ff9c"/><path d="M52 52h69v46h92" stroke="#b8ff9c" stroke-width="3" fill="none"/></svg></div>
           <h3>Maze Solver in C</h3>
-          <p>A programming project using graph search, dynamic data structures, maze generation, interactive play, and command-line options.</p>
+          <p>Independently programmed in C using BFS, DFS, queues, stacks, and related maze-generation and command-line functionality.</p>
           <div class="tags"><span>C</span><span>BFS / DFS</span><span>Dynamic memory</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
@@ -176,14 +178,19 @@
             </div>
           </details>
         </article>
+
+        <article class="project-card secondary-project reveal" id="project-ge-simulation">
+          <div class="project-topline"><span>VIRTUAL JOB SIMULATION</span><span>COMPLETED</span></div>
+          <h3>GE Aerospace Job Simulation</h3>
+          <p>Completed a virtual engineering job simulation. The exact program title, issuer, and completion date are not listed pending verification.</p>
+        </article>
       </div>
     </section>
 
     <section class="section-shell section-block about-section" id="about" aria-labelledby="aboutTitle">
       <div class="section-heading reveal"><h2 id="aboutTitle">About Me</h2><span class="section-line"></span></div>
       <div class="about-layout"><div class="about-body reveal">
-        <p>I'm an Electrical Engineering student at Stony Brook University. My current work spans a fabricated and tested NFC profile PCB and C++ control software for simulated energy management.</p>
-        <p>I enjoy moving between board layout, assembly, testing, and code—then working out why a physical or simulated system responds the way it does.</p>
+        <p>My project work spans PCB layout and assembly, embedded programming, and simulation. In customer-facing roles, I've trained coworkers and coordinated teams.</p>
       </div></div>
     </section>
 
@@ -202,16 +209,18 @@
       <div class="section-heading reveal"><h2 id="experienceTitle">Experience</h2><span class="section-line"></span></div>
       <div class="experience-layout reveal"><div class="experience-content">
           <div class="experience-entry">
-            <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–PRESENT</span><h3>Shake Shack</h3><p>Employee / Trainer · Selden, NY</p></div></div>
-            <p>Process roughly 150–250+ customer orders per shift and coordinate with teams of 5–10. Train approximately 25–30 coworkers, complete quality and sanitation checks, and help troubleshoot routine POS, equipment, or communication interruptions.</p>
+            <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–PRESENT</span><h3>Shake Shack</h3><p>Cross Trainer · Selden, NY</p></div></div>
+            <p class="experience-progression">Progression: Team Member → Trainer → Cross Trainer</p>
+            <p>As Cross Trainer, process roughly 150–250+ customer orders per shift, coordinate with teams of 5–10, and have trained approximately 25–30 employees. Also complete quality and sanitation checks and help troubleshoot routine POS, equipment, or communication interruptions.</p>
           </div>
           <div class="experience-entry">
-            <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–DECEMBER 2025</span><h3>First Class Valet</h3><p>Valet / Manager · Suffolk County, NY</p></div></div>
-            <p>Handled roughly 70–100+ vehicles per shift across more than 15 models, with key organization and recordkeeping. Coordinated arrivals and departures, supervised up to five employees, and supported roughly 200+ guest interactions during busy events, maintaining a zero-incident handling record during the documented period.</p>
+            <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–AUGUST 2026</span><h3>First Class Valet</h3><p>Valet · Suffolk County, NY</p></div></div>
+            <p>Handled roughly 70–100+ vehicles per shift, organized keys and records, coordinated arrivals and departures, and supervised up to five valets.</p>
           </div>
           <div class="experience-entry">
-            <div class="experience-role"><div><span class="meta-label">APRIL 2022–OCTOBER 2025</span><h3>Jefferson's Ferry Life Plan Community</h3><p>Dining Operations / Expeditor · South Setauket, NY</p></div></div>
-            <p>Worked across expeditor, waiter, runner, busser, host, and marketplace roles. Coordinated time-sensitive service for approximately 200 residents, checked dietary and order accuracy, trained coworkers, and worked with commercial kitchen workflows.</p>
+            <div class="experience-role"><div><span class="meta-label">APRIL 2022–OCTOBER 2025</span><h3>Jefferson's Ferry Life Plan Community</h3><p>Expeditor · South Setauket, NY</p></div></div>
+            <p class="experience-progression">Progression: Busser → Marketplace → Waiter → Runner → Expeditor</p>
+            <p>As Expeditor, coordinated dining and kitchen teams, checked order and dietary accuracy, and took on greater responsibility across service roles.</p>
           </div>
       </div></div>
     </section>
@@ -230,7 +239,7 @@
     <section class="section-shell contact-section" id="contact" aria-labelledby="contactTitle">
       <div class="contact-inner"><div class="contact-grid-bg" aria-hidden="true"></div>
         <div class="contact-content reveal"><h2 id="contactTitle">Contact</h2><p>Email me about roles, projects, or questions.</p><div class="contact-actions"><a class="btn btn-primary" href="mailto:jibrael.hanif@stonybrook.edu?subject=Hello%20Jibrael">Email <span aria-hidden="true">↗</span></a><a class="btn btn-quiet btn-outline" href="contact.vcf" download="Jibrael-Hanif.vcf">Save contact <span aria-hidden="true">↓</span></a></div></div>
-        <div class="contact-directory reveal"><div class="directory-head"><span>CONTACT DETAILS</span></div><div class="directory-row"><span>EMAIL</span><a href="mailto:jibrael.hanif@stonybrook.edu">jibrael.hanif@stonybrook.edu</a><button type="button" id="copyEmail" class="copy-button" aria-label="Copy email address" title="Copy email">COPY</button></div><div class="directory-row"><span>GITHUB</span><a href="https://github.com/JibraelHanif06" target="_blank" rel="noopener noreferrer">@JibraelHanif06 ↗</a></div><div class="directory-row"><span>LINKEDIN</span><a href="https://www.linkedin.com/in/jibraelhanif/" target="_blank" rel="noopener noreferrer">/in/jibraelhanif ↗</a></div><div class="directory-foot"><span id="copyStatus" role="status" aria-live="polite">EMAIL / GITHUB / LINKEDIN</span><span>JH © <span id="year">2026</span></span></div></div>
+        <div class="contact-directory reveal"><div class="directory-head"><span>CONTACT DETAILS</span></div><div class="directory-row"><span>EMAIL</span><a href="mailto:jibrael.hanif@stonybrook.edu">jibrael.hanif@stonybrook.edu</a><button type="button" id="copyEmail" class="copy-button" aria-label="Copy email address" title="Copy email">COPY</button></div><div class="directory-row"><span>PHONE</span><a href="tel:+16317643387">+1 (631) 764-3387</a></div><div class="directory-row"><span>GITHUB</span><a href="https://github.com/JibraelHanif06" target="_blank" rel="noopener noreferrer">@JibraelHanif06 ↗</a></div><div class="directory-row"><span>LINKEDIN</span><a href="https://www.linkedin.com/in/jibraelhanif/" target="_blank" rel="noopener noreferrer">/in/jibraelhanif ↗</a></div><div class="directory-foot"><span id="copyStatus" role="status" aria-live="polite">EMAIL / PHONE / GITHUB / LINKEDIN</span><span>JH © <span id="year">2026</span></span></div></div>
       </div>
     </section>
   </main>

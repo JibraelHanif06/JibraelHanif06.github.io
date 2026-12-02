@@ -89,3 +89,4 @@ body[data-theme=light]{--quiet:#526b6e}
 body{overflow-x:clip}
 .site-header{position:sticky;top:0;background:rgba(7,17,23,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 body[data-theme=light] .site-header{background:rgba(239,247,246,.94)}
+.experience-entry>.experience-progression{display:block;color:var(--quiet);font-size:11px;line-height:1.55;margin-top:5px}
