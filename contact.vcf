@@ -1,11 +1,10 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Hanif;Jibrael Mohamed;;;
-FN:Jibrael Mohamed Hanif
+N:Hanif;Jibrael;;;
+FN:Jibrael Hanif
 ORG:Stony Brook University
 TITLE:Electrical Engineering Student - Power & Energy Systems
 EMAIL;TYPE=INTERNET:jibrael.hanif@stonybrook.edu
-TEL;TYPE=CELL:+16317643387
 URL:https://github.com/JibraelHanif06
 X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/jibraelhanif/
 NOTE:Electrical Engineering student at Stony Brook University; interested in power and energy systems, PCB design, and embedded technology.
