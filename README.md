@@ -1,61 +1,149 @@
-# Jibrael Mohamed Hanif — NFC Portfolio / Digital Business Card
+# Jibrael Mohamed Hanif — Engineering Portfolio
 
-A mobile-first, responsive, static personal website designed for a physical NFC PCB business card. Uses plain HTML, CSS, SVG, and JavaScript. No build step, framework, paid service, external font, tracking, or API required.
+A mobile-first, accessible portfolio for Jibrael Mohamed Hanif, an Electrical Engineering student at Stony Brook University. The site presents his education, engineering projects, technical toolkit, professional experience, and contact information.
 
-## Contents
+The website is intentionally static: plain HTML, CSS, SVG, and JavaScript. It has no build step, framework, external fonts, backend, tracking service, or API.
 
-- `index.html` — the full site
-- `assets/styles.css` — layout, themes, responsiveness, motion
-- `assets/app.js` — optional signal-mode display, theme switch, menu, copy email, scroll effects
-- `assets/favicon.svg` — site icon
-- `assets/share-card.svg` — social link preview art (some social platforms require raster PNG; replace with PNG if needed)
-- `contact.vcf` — downloadable contact entry
-- `.nojekyll` — deploy static files without Jekyll processing
+## File structure
 
-## Preview on your computer
+- `index.html` — page structure and portfolio content
+- `styles.css` — visual system, themes, responsive layouts, and motion
+- `app.js` — menu, theme, signal display, reveal, scroll, and copy-email behavior
+- `contact.vcf` — downloadable contact card
+- `favicon.svg` — browser icon
+- `share-card.svg` — editable social sharing artwork
+- `share-card.png` — raster social sharing artwork
+- `.nojekyll` — prevents GitHub Pages from applying Jekyll processing
 
-Double-click `index.html` to preview in a browser. For the closest deployment test, run a local static web server or use VS Code Live Server. A `file://` preview should still display the design; clipboard access may be restricted.
+There is intentionally no `assets/` directory. Keep new references relative to the repository root.
 
-## Publish on GitHub Pages (recommended for the NFC URL)
+## Preview locally
 
-Option A — short URL, if the name is free: create a **public** repository named exactly `JibraelHanif06.github.io` in the `JibraelHanif06` account, then upload **the contents of this folder**, not the outer ZIP. In repository **Settings → Pages → Build and deployment**, choose `Deploy from a branch`, `main`, and `/(root)`, then **Save**. Wait until GitHub Pages shows the live URL:
+Open `index.html` directly in a browser, or use VS Code Live Server for the closest GitHub Pages behavior:
+
+1. Open this repository in VS Code.
+2. Install and start Live Server, or run `python -m http.server 8000` from the repository.
+3. Open `http://localhost:8000/` for a local server.
+4. Test 320px-wide, phone, tablet, laptop, and wide-desktop layouts.
+
+Clipboard copying may be restricted under `file://` and some browser configurations. Email and phone links remain usable without clipboard access.
+
+## Editing profile content
+
+Update visible text in `index.html`. Repeated contact details are also stored in `contact.vcf` and in the email/phone links, so update all copies consistently.
+
+Before publishing, confirm:
+
+- The public email, phone number, and location
+- The First Class Valet end date or status
+- Any role volume or training figures
+- Whether each project is in development, prototyped, or completed
+- Whether claims about NFC operation or buzzer testing have been physically verified
+
+Do not present 3 kW IEMS demand figures as a physical 3 kW power system. The IEMS is a simulated control project unless physical hardware is later confirmed.
+
+## Adding or editing projects
+
+Edit the project cards inside the `project-grid` in `index.html`. Use one of these states only when supported:
+
+- `In Development`
+- `Prototype`
+- `Completed`
+- `Course Project`
+
+Do not add repository links until the destination has been verified. If a project repository is public, add a real link from the card rather than a placeholder.
+
+## Adding images
+
+The existing decorative project graphics are inline SVG. Additional images should be stored in the repository root or in a deliberately documented folder, then referenced with a working relative path.
+
+For accessible content:
+
+- Add meaningful `alt` text to informative images.
+- Use `aria-hidden="true"` on decorative illustrations.
+- Do not place essential project or contact information only inside an image.
+
+## Adding a résumé
+
+Only add a résumé download after a real PDF exists in the repository. Suggested workflow:
+
+1. Place the PDF in the repository root, for example `Jibrael-Hanif-Resume.pdf`.
+2. Confirm every detail in the PDF is accurate and approved for public use.
+3. Add a download link in `index.html`, or replace the contact action once the final PDF is available.
+
+Do not use placeholder links or represent an unverified résumé as final.
+
+## Contact card maintenance
+
+The vCard is `contact.vcf`. Keep its name, email, phone, organization, title, GitHub URL, LinkedIn URL, and note synchronized with `index.html`.
+
+Avoid publishing private contact details, and remember that GitHub Pages is public.
+
+## Accessibility and responsive testing
+
+The site includes:
+
+- Semantic headings and navigation
+- A skip-to-content link
+- Keyboard-visible focus states
+- Mobile navigation with `aria-expanded`
+- Reduced-motion support
+- Responsive 320px+ layouts
+- Descriptive control and link names
+
+For manual checks:
+
+1. Test keyboard-only navigation and menu closure.
+2. Verify visible focus on every control and link.
+3. Zoom to 200% and confirm no horizontal overflow.
+4. Test with reduced motion enabled.
+5. Inspect narrow phone, tablet, laptop, and wide desktop widths.
+6. Confirm no essential content depends on animation or hover.
+
+## Commit and publish
+
+Do not commit or publish until the user approves the changes.
+
+After approval, a normal local workflow is:
+
+```powers
+git status
+git diff --stat
+git diff
+git add index.html styles.css app.js contact.vcf README.md
+git commit -m "Refresh engineering portfolio"
+git push origin main
+```
+
+The commit should also include only the additional files intentionally changed.
+
+## GitHub Pages
+
+For a repository named `JibraelHanif06.github.io`, GitHub Pages can serve the repository root at:
 
 `https://jibraelhanif06.github.io/`
 
-Option B — ordinary project repository: create a **public** repo named `jibrael-profile`, upload the folder contents to `main`, and enable Pages `main` `/(root)`. Your expected URL would be:
+In the GitHub repository:
 
-`https://jibraelhanif06.github.io/jibrael-profile/`
+1. Open **Settings → Pages**.
+2. Choose **Deploy from a branch**.
+3. Select `main` and `/(root)`.
+4. Save and wait for GitHub Pages to build.
+5. Confirm the final live URL before writing it to an NFC tag.
 
-**These are suggested URL formats, not deployed/verified links.** Confirm the actual live link from GitHub Pages and test on a phone before writing your NFC tag.
+If the project is hosted in another repository, GitHub Pages may produce a project-subpath URL instead.
 
-You can also use Netlify, Cloudflare Pages, or other static hosting. Keep the final URL stable, because the NFC tag stores this URL.
+## NFC URL maintenance
 
-## Write the URL to the physical NXP NT3H2211 NFC PCB
+Program the verified public HTTPS URL into the NFC tag. Keep the URL stable: the portfolio can continue being edited after publication, but changing the deployed URL would require rewriting the physical tag.
 
-1. Assemble and inspect the NFC IC and antenna and test reading before writing.
-2. Install **NFC Tools** by wakdev (Android or iOS).
-3. Open **Read** and scan the board. Confirm the tag is recognized and writable.
-4. In **Write → Add a record → URL/URI**, enter your **verified deployed `https://` page URL**.
-5. Tap **Write** and hold the phone near the PCB antenna until success.
-6. Read the tag again with NFC Tools, then try a normal phone tap and open the link.
-7. **Do not lock or make the tag read-only** while iterating.
+Test the tag on multiple compatible phones. Do not lock or password-protect the tag while the implementation is still being verified.
 
-**Important chip-specific note:** NXP NTAG I²C plus chips may require initialization of the NFC Forum Type 2 Tag capability container (CC) and NDEF TLV before a writer app treats the tag as formatted. Consult the NXP NT3H2111/NT3H2211 datasheet if an unformatted tag is detected. Do not experiment with raw memory lock/password blocks without understanding their consequences.
+## Troubleshooting
 
-A normal computer or tablet doesn't need NFC hardware to open the site; it just needs a web browser and the URL. A device needs compatible NFC capability only for the *tap* step.
-
-## Make this profile yours before publishing
-
-- Full name: `Jibrael Mohamed Hanif` based on your card artwork; edit if your preferred professional display name differs.
-- Email: `jibrael.hanif@stonybrook.edu` — confirm it is correct.
-- Phone: `631-764-3387` — confirm before making the site public.
-- GitHub: `https://github.com/JibraelHanif06` — confirm the handle.
-- Experience figures: Shake Shack training roughly 25–30 teammates — verify that this is how you want to present it publicly.
-- Project descriptions: written conservatively; do not claim your NFC buzzer or phone tap has been tested unless it has.
-- LinkedIn and resume links were **not** included because verified URLs/files were not provided. Once available, add them to the Contact directory/navigation.
-- Web privacy: anything on the published GitHub Pages site, including your phone number, will be public. Remove fields you don't wish to publish.
-- You can edit anything after programming the tag: keep the deployed URL unchanged.
-
-## Responsive/Accessibility notes
-
-320px+ phones, tablet and desktop widths, keyboard-accessible navigation/buttons, skip link, reduced-motion support, semantic HTML, no third-party trackers, optional dark/light switch. The visual SVG is an illustration, not a real electrical measurement.
+- **The page does not update:** confirm the correct branch and reload with cache bypass.
+- **A relative image or link is broken:** verify the exact filename and repository root path.
+- **The mobile menu does not open:** confirm `app.js` is loading and check the browser console.
+- **Email copying fails:** use the visible email link; clipboard access may be blocked.
+- **GitHub Pages uses Jekyll:** keep `.nojekyll` at the repository root.
+- **NFC opens the wrong page:** verify the deployed URL and read the tag with an NFC tool after writing.
