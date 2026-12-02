@@ -1,25 +1,38 @@
-# Jibrael Mohamed Hanif
+# Jibrael Hanif — Engineering Portfolio
 
-This is my personal engineering portfolio. It is a place to share who I am, what I am studying, and the projects I have built while learning electrical engineering.
+Static portfolio for an Electrical Engineering student at Stony Brook University. It highlights an assembled NFC profile PCB, a code-and-simulation energy-management project, and course projects.
 
-I am an Electrical Engineering student at Stony Brook University, expected to graduate in May 2028. My interests include power and energy systems, embedded systems, electronics, PCB design, controls, and hands-on testing.
+Live site: <https://jibraelhanif06.github.io/>
 
-## Projects
+## Stack and files
 
-- **Intelligent Energy Management System** — An Arduino-based project for managing simulated solar generation, battery storage, facility demand, EV charging, and utility-grid interaction.
-- **NFC Electrical Engineering PCB Card** — A custom business card PCB combining NFC, antenna design, oscillator and buzzer circuitry, CAD, fabrication, and a 3D-printed protective sleeve.
-- **ATmega4809 Digital Clock** — A partner project involving embedded C, timers, ADC features, physical controls, displays, soldered hardware, and lab equipment.
-- **AVR128DB48 Interrupt Interface** — A register-level AVR Assembly project using GPIO, interrupts, keypad input, and LED output.
-- **Maze Solver in C** — A programming project using breadth-first search, depth-first search, stacks, queues, maze generation, and command-line interaction.
+- `index.html` — portfolio content, project details, metadata, and links
+- `styles.css` — responsive layout, themes, and reduced-motion behavior
+- `app.js` — mobile navigation, theme switch, scroll indicator, reveal effects, and copy-email control
+- `contact.vcf` — downloadable vCard
+- `favicon.svg`, `share-card.svg`, `share-card.png` — site icon and social preview assets
+- `.nojekyll` — GitHub Pages root deployment marker
 
-## Built with
+The site uses plain HTML, CSS, and JavaScript; there is no build step or backend. Keep asset paths relative to the repository root.
 
-The website is plain HTML, CSS, and JavaScript. It is static, lightweight, and hosted through GitHub Pages, so it does not require a framework or backend.
+## Local preview
 
-## Contact
+Open `index.html` in a browser, or run `python -m http.server 8000` from the repository root and visit <http://localhost:8000/>.
 
-- Email: [jibrael.hanif@stonybrook.edu](mailto:jibrael.hanif@stonybrook.edu)
-- GitHub: [github.com/JibraelHanif06](https://github.com/JibraelHanif06)
-- LinkedIn: [linkedin.com/in/jibraelhanif](https://www.linkedin.com/in/jibraelhanif/)
+## Updating the site
 
-The site also includes a downloadable contact card.
+Edit copy and project details in `index.html`. Add only verified project links, status information, photos, and measurements. The IEMS repository is <https://github.com/JibraelHanif06/Smart-EV-Energy-Management-System>; its power values describe simulated demand, not physical power transfer.
+
+Add real project photos at the repository root (or in a documented subfolder) and reference them with relative paths. Provide descriptive `alt` text for informative images; mark decorative illustrations `aria-hidden="true"`. A revised résumé PDF can be added when ready; do not link the outdated résumé.
+
+Update public contact details in both `index.html` and `contact.vcf`. The NFC profile card is designed to direct visitors to the portfolio; keep the deployed URL stable if it has been written to a tag.
+
+## NFC URL
+
+After confirming the deployed HTTPS address, write it as a URL/URI record with an NFC writing app and read the tag back to verify the stored address. Keep the tag writable while the project is being iterated. If a reader reports an unformatted tag, consult documentation for the exact installed NFC chip; avoid changing lock or password settings without understanding their effect.
+
+## Accessibility and deployment
+
+The page includes semantic sections, a skip link, visible keyboard focus, native expandable project notes, responsive layouts, and reduced-motion support. Check keyboard navigation and narrow-screen layouts when changing the interface.
+
+GitHub Pages serves this repository from the `main` branch and repository root. After approved changes are pushed, confirm the deployment and live URL in the repository's **Settings → Pages**.

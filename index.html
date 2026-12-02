@@ -4,11 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#071117" />
-  <meta name="description" content="Meet Jibrael Mohamed Hanif — Electrical Engineering student at Stony Brook University, exploring power and energy systems, electronics, and the intersection of hardware and human connection." />
+  <meta name="description" content="Jibrael Mohamed Hanif is an Electrical Engineering student at Stony Brook University. Explore his NFC PCB and simulated energy-management controller projects." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jibraelhanif06.github.io/" />
   <meta property="og:title" content="Jibrael Mohamed Hanif | Electrical Engineering" />
-  <meta property="og:description" content="Building at the intersection of power, hardware, and possibility. Meet Jibrael, explore projects, and connect." />
-  <meta property="og:image" content="share-card.png" />
+  <meta property="og:description" content="Explore Jibrael Hanif's physical NFC PCB project and software-based energy-management system." />
+  <meta property="og:image" content="https://jibraelhanif06.github.io/share-card.png" />
+  <meta property="og:image:alt" content="Jibrael Hanif Electrical Engineering portfolio preview" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="color-scheme" content="dark light" />
   <title>Jibrael Mohamed Hanif — Electrical Engineering</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -26,10 +29,10 @@
       <span class="brand-label">JIBRAEL <b>HANIF</b><small>PERSONAL / 2026</small></span>
     </a>
     <nav id="primaryNav" class="primary-nav" aria-label="Primary navigation">
-      <a href="#about">About</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Toolkit</a>
       <a href="#experience">Experience</a>
+      <a href="#skills">Toolkit</a>
+      <a href="#about">About</a>
       <a href="#education">Education</a>
       <a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
     </nav>
@@ -61,48 +64,130 @@
         </div>
       </div>
 
-      <div class="hero-visual" aria-label="Interactive engineering signal visual">
-        <div class="visual-heading"><span><i class="visual-led"></i> LIVE SIGNAL / SIMULATION</span><span>JH—01 <i class="plus-mark">＋</i></span></div>
-        <div class="visual-core">
-          <svg class="scope-art" id="scopeGraphic" viewBox="0 0 510 480" role="img" aria-label="Stylized printed circuit traces surrounding an oscilloscope-like signal display">
-            <defs>
-              <linearGradient id="traceColor" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#91f3ed"/><stop offset="1" stop-color="#a3fc9c"/></linearGradient>
-              <linearGradient id="centerGlow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102c33"/><stop offset="1" stop-color="#07191f"/></linearGradient>
-              <filter id="signalGlow" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            </defs>
-            <g class="scope-grid" stroke="currentColor" opacity=".13"><path d="M25 60H485M25 105H485M25 150H485M25 195H485M25 240H485M25 285H485M25 330H485M25 375H485M25 420H485"/><path d="M70 25V455M115 25V455M160 25V455M205 25V455M250 25V455M295 25V455M340 25V455M385 25V455M430 25V455"/></g>
-            <circle cx="255" cy="237" r="178" class="orbit orbit1"/><circle cx="255" cy="237" r="205" class="orbit orbit2" stroke-dasharray="3 12"/><circle cx="255" cy="237" r="150" class="orbit orbit3"/>
-            <g class="orbital-nodes" fill="none" stroke="url(#traceColor)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M47 169h63l30 30h41"/><path d="M46 205h77l23 23h35"/><path d="M44 246h104l33-0"/>
-              <path d="M330 199h54l28-28h54"/><path d="M330 228h61l18-18h58"/><path d="M330 257h61l18 18h58"/>
-              <path d="M214 146v-35l-22-22V53"/><path d="M258 146v-52"/><path d="M303 146v-32l27-26V53"/>
-              <path d="M215 326v36l-19 19v31"/><path d="M258 326v53"/><path d="M300 326v36l22 20v30"/>
-              <circle cx="44" cy="169" r="5"/><circle cx="46" cy="205" r="5"/><circle cx="44" cy="246" r="5"/><circle cx="467" cy="171" r="5"/><circle cx="467" cy="210" r="5"/><circle cx="467" cy="275" r="5"/>
-              <circle cx="192" cy="53" r="5"/><circle cx="258" cy="94" r="5"/><circle cx="330" cy="53" r="5"/><circle cx="196" cy="412" r="5"/><circle cx="258" cy="379" r="5"/><circle cx="322" cy="412" r="5"/>
-            </g>
-            <rect x="180" y="145" width="150" height="182" rx="22" class="chip-body"/><rect x="191" y="156" width="128" height="160" rx="14" class="chip-inset"/>
-            <path id="signalPath" d="M198 238H313" stroke="url(#traceColor)" stroke-width="3.5" fill="none" stroke-linecap="round" filter="url(#signalGlow)"/>
-            <text x="255" y="202" text-anchor="middle" class="svg-readout-small">SIGNAL ENGINEERING</text>
-            <text x="255" y="294" text-anchor="middle" class="svg-readout-number" id="scopeNumber">13.56</text>
-            <text x="255" y="308" text-anchor="middle" class="svg-readout-small" id="scopeUnits">MHz / NFC</text>
-            <path d="M212 364h86" stroke="url(#traceColor)" stroke-width="1.5" stroke-dasharray="5 9" opacity=".5"/>
-          </svg>
-          <div class="core-corner cc-tl">01</div><div class="core-corner cc-br">V / Hz</div>
-        </div>
-        <div class="visual-controls" aria-label="Choose an engineering signal display">
-          <div class="signal-switch" role="group" aria-label="Signal visual mode">
-            <button type="button" class="signal-choice is-active" data-signal="nfc" aria-pressed="true">NFC</button>
-            <button type="button" class="signal-choice" data-signal="ac" aria-pressed="false">AC POWER</button>
-            <button type="button" class="signal-choice" data-signal="digital" aria-pressed="false">DIGITAL</button>
+      <div class="hero-showcase" aria-label="Featured engineering projects">
+        <article class="hero-project hero-iems">
+          <div class="hero-project-label"><span>EMBEDDED SOFTWARE / 2026</span><span>CODE + SIMULATION</span></div>
+          <h2>Intelligent Energy Management System</h2>
+          <p>Controller software that allocates simulated solar, battery, facility, EV, and grid demand by priority. The 3,000 W EV load is a model input—not physical power hardware.</p>
+          <div class="hero-system-map" aria-label="Conceptual system flow: simulated energy sources and loads inform controller decisions">
+            <div class="system-inputs"><span>Solar</span><span>Battery</span><span>Grid</span></div>
+            <span class="system-arrow" aria-hidden="true">↓</span>
+            <strong>Priority controller</strong>
+            <span class="system-arrow" aria-hidden="true">↓</span>
+            <span class="system-output">Facility + EV loads</span>
           </div>
-          <p id="signalCaption" aria-live="polite">13.56 MHz · My physical NFC business-card project</p>
-        </div>
+          <div class="hero-project-actions">
+            <a href="https://github.com/JibraelHanif06/Smart-EV-Energy-Management-System" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+            <a href="#project-iems">Project notes <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article class="hero-project hero-nfc">
+          <div class="hero-project-label"><span>PHYSICAL ELECTRONICS</span><span>ASSEMBLED + TESTED</span></div>
+          <h2>NFC Pocket Profile PCB</h2>
+          <p>A custom two-layer board combining an NFC tag, loop antenna, and QR backup. It bridges hands-on PCB work and this portfolio.</p>
+          <a class="hero-secondary-link" href="#project-nfc">Explore the PCB project <span aria-hidden="true">↓</span></a>
+        </article>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="bottom-long-line"></span><span>40° 54' N · STONY BROOK, NY</span></div>
+    </section>
+
+    <section class="section-shell section-block projects-section" id="projects" aria-labelledby="projectsTitle">
+      <div class="section-heading reveal"><span class="section-index">02 / BUILT &amp; BUILDING</span><span class="section-line"></span><span class="section-aside">LEARNING BY MAKING</span></div>
+      <div class="section-intro reveal"><div><p class="section-kicker">SELECTED PROJECTS</p><h2 id="projectsTitle">Proof is in <span>the process.</span></h2></div><p>Projects are where I work through engineering decisions, debugging, iteration, and what I learn along the way.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured-project reveal" id="project-nfc">
+          <div class="project-topline"><span>01 / HARDWARE + COMMUNICATION</span><span class="project-state"><i></i> ASSEMBLED + TESTED</span></div>
+          <div class="featured-layout">
+            <div class="project-copy">
+              <div class="project-icon-small">POCKET PROFILE PCB</div>
+              <h3>NFC Pocket Profile<span class="project-title-spark">.</span></h3>
+              <p>A custom two-layer PCB designed for 13.56 MHz NFC, with a board-mounted loop antenna. The pocket profile card pairs physical electronics work with this portfolio and includes a QR-code backup for access.</p>
+              <div class="tags"><span>Fusion Electronics</span><span>Two-layer PCB</span><span>Antenna layout</span><span>Assembly</span><span>Testing</span></div>
+            </div>
+            <div class="nfc-spec-panel" aria-label="NFC PCB design details">
+              <div><span>DESIGN</span><strong>Two-layer PCB</strong></div>
+              <div><span>RF LINK</span><strong>13.56 MHz NFC</strong></div>
+              <div><span>ANTENNA</span><strong>PCB loop layout</strong></div>
+              <div><span>ACCESS</span><strong>NFC + QR backup</strong></div>
+              <small>Design summary, not a photograph or measurement.</small>
+            </div>
+          </div>
+          <details class="project-details">
+            <summary>Open engineering notes</summary>
+            <div class="case-study">
+              <div><h4>Objective</h4><p>Connect a pocket-sized physical profile card to a digital portfolio while bringing PCB design, NFC, fabrication, and a protective sleeve together in one project.</p></div>
+              <div><h4>Design and build</h4><p>The workflow includes component selection, schematic capture and two-layer layout in Fusion Electronics, a 13.56 MHz loop antenna, fabrication, surface-mount assembly, and a 3D-printable sleeve.</p></div>
+              <div><h4>Testing and limits</h4><p>The board is assembled and tested. Specific test setup, measurements, NFC read/write results, and buzzer operation are not represented here as verified results.</p></div>
+            </div>
+          </details>
+          <div class="project-footer"><span>PCB design → assembly → test</span><a href="#contact">Ask me about the build <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="project-card secondary-project project-card-iems reveal" id="project-iems">
+          <div class="project-topline"><span>02 / EMBEDDED SOFTWARE + ENERGY</span><span>CODE + SIMULATION</span></div>
+          <div class="mini-art iems-art" aria-hidden="true"><span>SIMULATED INPUTS</span><strong>PRIORITY CONTROL</strong><span>GRID SCENARIOS</span></div>
+          <h3>Intelligent Energy Management System</h3>
+          <p>Arduino Uno R4 WiFi and C++ control software for simulated solar, facility demand, battery storage, EV charging, and grid interaction. Up to 3,000 W is a simulated EV-demand value, not physical power transfer.</p>
+          <div class="tags"><span>Arduino Uno R4 WiFi</span><span>C++</span><span>Priority logic</span><span>Battery thresholds</span></div>
+          <details class="project-details">
+            <summary>Open engineering notes</summary>
+            <div class="case-study">
+              <div><h4>Objective</h4><p>Explore how a controller can allocate modeled energy among facility loads and EV charging as solar availability, battery state, and grid conditions change.</p></div>
+              <div><h4>Control decisions</h4><p>The code models priority-based demand allocation, configurable battery reserve and critical charge thresholds, and emergency behavior that favors essential loads during simulated grid outages.</p></div>
+              <div><h4>Implementation and limits</h4><p>The Arduino-targeted C++ project includes ADC-input and 128×64 I²C OLED software paths and nonblocking <code>millis()</code> timing. This is code and simulation only: no installed facility system, physical power transfer, or physical power-system testing is claimed.</p></div>
+            </div>
+          </details>
+          <p class="project-link"><a href="https://github.com/JibraelHanif06/Smart-EV-Energy-Management-System" target="_blank" rel="noopener noreferrer">Browse the project source <span aria-hidden="true">↗</span></a></p>
+        </article>
+
+        <article class="project-card secondary-project reveal" id="project-clock">
+          <div class="project-topline"><span>03 / EMBEDDED SYSTEMS</span><span>COMPLETED · PARTNER PROJECT</span></div>
+          <div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>12<span>:</span>48<span class="clock-sec">:06</span></div><small>ATMEGA4809 / 2024</small></div></div>
+          <h3>ATmega4809 Digital Clock</h3>
+          <p>A partner/course build with clock, stopwatch, timer, buzzer/SOS, ADC features, and physical display and control interfaces.</p>
+          <div class="tags"><span>Embedded C</span><span>ATmega4809</span><span>Lab debugging</span></div>
+          <details class="project-details">
+            <summary>Open engineering notes</summary>
+            <div class="case-study">
+              <div><h4>My contribution</h4><p>This was collaborative work. My work included assembling and soldering hardware and programming functionality in embedded C.</p></div>
+              <div><h4>Build and debug</h4><p>Clock, stopwatch, timer, buzzer/SOS, ADC-related features, and physical controls were part of the project. Testing and debugging used an oscilloscope, multimeter, function generator, and LTspice.</p></div>
+            </div>
+          </details>
+        </article>
+
+        <article class="project-card secondary-project reveal" id="project-avr">
+          <div class="project-topline"><span>04 / REGISTER-LEVEL I/O</span><span>COURSE PROJECT</span></div>
+          <div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>AVR <span>I/O</span></div><small>PORTC / PORTD</small></div></div>
+          <h3>AVR128DB48 Interrupt Interface</h3>
+          <p>A course project using AVR Assembly to process keypad input and drive LEDs through direct GPIO and interrupt handling.</p>
+          <div class="tags"><span>AVR Assembly</span><span>GPIO</span><span>Interrupts</span></div>
+          <details class="project-details">
+            <summary>Open engineering notes</summary>
+            <div class="case-study">
+              <div><h4>Objective</h4><p>Build an interrupt-driven interface that responds to keypad input and controls LED output.</p></div>
+              <div><h4>Implementation</h4><p>Used AVR Assembly and register-level configuration for PORTC/PORTD, GPIO, and interrupt behavior.</p></div>
+            </div>
+          </details>
+        </article>
+
+        <article class="project-card secondary-project maze-project reveal" id="project-maze">
+          <div class="project-topline"><span>05 / SOFTWARE + DATA STRUCTURES</span><span>COURSE PROJECT</span></div>
+          <div class="mini-art energy-art" aria-hidden="true"><svg viewBox="0 0 320 150" fill="none"><path d="M30 30h260v90H30zm45 0v90m45-90v90m45-90v90m45-90v90m45-90v90M30 75h260" stroke="#72e4e0" stroke-width="2"/><circle cx="52" cy="52" r="7" fill="#b8ff9c"/><path d="M52 52h69v46h92" stroke="#b8ff9c" stroke-width="3" fill="none"/></svg></div>
+          <h3>Maze Solver in C</h3>
+          <p>A programming project using graph search, dynamic data structures, maze generation, interactive play, and command-line options.</p>
+          <div class="tags"><span>C</span><span>BFS / DFS</span><span>Dynamic memory</span></div>
+          <details class="project-details">
+            <summary>Open engineering notes</summary>
+            <div class="case-study">
+              <div><h4>Implementation</h4><p>Includes breadth-first search (BFS), depth-first search (DFS), a circular queue, a dynamically allocated stack, maze generation, game mode, command-line interaction, and pointer-based memory management.</p></div>
+              <div><h4>Algorithm choice</h4><p>For an unweighted maze, BFS explores paths by distance and can return a shortest path. DFS explores a branch before backtracking, so it does not guarantee the shortest route.</p></div>
+            </div>
+          </details>
+        </article>
+      </div>
     </section>
 
     <section class="section-shell section-block about-section" id="about" aria-labelledby="aboutTitle">
-      <div class="section-heading reveal"><span class="section-index">01 / THE PERSON</span><span class="section-line"></span><span class="section-aside">MORE THAN A TITLE</span></div>
+      <div class="section-heading reveal"><span class="section-index">03 / THE PERSON</span><span class="section-line"></span><span class="section-aside">MORE THAN A TITLE</span></div>
       <div class="about-layout">
         <div class="about-statement reveal">
           <p class="section-kicker">A LITTLE ABOUT ME</p>
@@ -111,69 +196,35 @@
         </div>
         <div class="about-body reveal">
           <p>I'm <strong>Jibrael Mohamed Hanif</strong>, an Electrical Engineering student at <strong>Stony Brook University</strong> expected to graduate in May 2028. I'm especially interested in <strong>power and energy systems</strong>, embedded controls, and hardware/software integration.</p>
-          <p>What draws me to engineering is the moment an idea becomes real: when a schematic becomes a PCB, a signal appears on an instrument, or a system finally behaves the way the theory predicted. I like understanding not just <em>what</em> works, but <em>why</em>.</p>
-          <p>I'm developing that mindset through circuit design, electronics labs, embedded C, electromagnetics, semiconductors, and hands-on prototyping. Outside the classroom, working in fast-moving teams has taught me how important communication, consistency, and taking ownership really are.</p>
-          <div class="about-quote"><span aria-hidden="true">“</span><p>My goal isn't simply to know more. It's to become the kind of engineer who can take a complex problem, break it down, and build something useful.</p></div>
+          <p>I like moving from a schematic or control idea to something I can build, inspect, and test. That means tracing a circuit, checking how embedded logic handles changing conditions, and iterating when the result does not match the plan.</p>
+          <p>My projects range from an assembled NFC PCB to software that explores energy-management decisions under simulated conditions. I want to keep building the technical judgment to understand why systems behave as they do.</p>
         </div>
       </div>
     </section>
 
-    <section class="section-shell section-block projects-section" id="projects" aria-labelledby="projectsTitle">
-      <div class="section-heading reveal"><span class="section-index">02 / BUILT &amp; BUILDING</span><span class="section-line"></span><span class="section-aside">LEARNING BY MAKING</span></div>
-      <div class="section-intro reveal"><div><p class="section-kicker">SELECTED PROJECTS</p><h2 id="projectsTitle">Proof is in <span>the process.</span></h2></div><p>Projects are where I turn coursework into decisions, iterations, measurements, and lessons that stick.</p></div>
-      <div class="project-grid">
-        <article class="project-card featured-project reveal">
-          <div class="project-topline"><span>01 / EMBEDDED + ENERGY</span><span class="project-state"><i></i> IN DEVELOPMENT</span></div>
-          <div class="featured-layout">
-            <div class="project-copy">
-              <div class="project-icon-small">↗ &nbsp; FEATURED BUILD</div>
-              <h3>Intelligent Energy Management System<span class="project-title-spark">.</span></h3>
-              <p>An independent 2026 embedded controller for simulated solar generation, facility demand, battery storage, EV charging, and utility-grid interaction. It allocates up to 3,000 W of simulated EV demand by priority, applies configurable battery reserve and critical charge thresholds, and uses emergency logic to protect essential loads during simulated grid outages. A 128×64 I²C OLED and ADC inputs provide monitoring, while nonblocking <code>millis()</code> timing supports iterative debugging and Git-based development.</p>
-              <div class="tags"><span>Arduino Uno R4 WiFi</span><span>C++</span><span>ADC</span><span>I²C OLED</span><span>Embedded Controls</span></div>
-            </div>
-            <div class="featured-art" aria-hidden="true">
-              <svg viewBox="0 0 420 280" fill="none">
-                <rect x="45" y="38" width="330" height="204" rx="18" fill="#0b1b22" stroke="#72e4e0" stroke-width="2"/>
-                <g fill="none" stroke="#72e4e0" stroke-width="2"><rect x="72" y="70" width="74" height="44" rx="7"/><rect x="173" y="70" width="74" height="44" rx="7"/><rect x="274" y="70" width="74" height="44" rx="7"/><rect x="173" y="158" width="74" height="44" rx="7"/></g>
-                <text x="109" y="97" text-anchor="middle" fill="#dffaf5" font-size="12" font-family="Arial">SOLAR</text><text x="210" y="97" text-anchor="middle" fill="#dffaf5" font-size="12" font-family="Arial">BATTERY</text><text x="311" y="97" text-anchor="middle" fill="#dffaf5" font-size="12" font-family="Arial">GRID</text><text x="210" y="185" text-anchor="middle" fill="#dffaf5" font-size="12" font-family="Arial">CONTROLLER</text>
-                <path d="M146 92h27M247 92h27M210 114v44M210 202v23H95v-111M210 225h101V114" stroke="#b8ff9c" stroke-width="2"/>
-              </svg>
-              <div class="art-chip">SIMULATED POWER / 2026</div>
-            </div>
-          </div>
-          <div class="project-footer"><span>Simulation → priority logic → monitoring</span><span aria-hidden="true">◉ 01</span></div>
-        </article>
-        <article class="project-card secondary-project reveal"><div class="project-topline"><span>02 / HARDWARE + COMMUNICATION</span><span>PROTOTYPE</span></div><div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>13.56 <span>MHz</span></div><small>NFC / CUSTOM PCB</small></div></div><h3>NFC Electrical Engineering PCB Card</h3><p>A 2026 project combining a custom two-layer PCB, NXP NT3H2211 NFC memory tag, perimeter antenna, tuning capacitors, and a buzzer oscillator circuit. The board is intended to connect physical hardware directly to this website.</p><div class="tags"><span>Fusion Electronics</span><span>PCB Design</span><span>Surface-mount assembly</span></div></article>
-        <article class="project-card secondary-project reveal"><div class="project-topline"><span>03 / EMBEDDED SYSTEMS</span><span>COURSE PROJECT</span></div><div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>12<span>:</span>48<span class="clock-sec">:06</span></div><small>ATMEGA4809 / 2024</small></div></div><h3>ATmega4809 Digital Clock</h3><p>A partner/course project with clock, stopwatch, timer, buzzer/SOS, ADC-related features, and physical display/control interfaces. Debugging used oscilloscopes, meters, signal generators, and LTspice.</p><div class="tags"><span>Embedded C</span><span>Timers</span><span>ADC</span><span>Oscilloscope</span></div></article>
-        <article class="project-card secondary-project reveal"><div class="project-topline"><span>04 / REGISTER-LEVEL I/O</span><span>COURSE PROJECT</span></div><div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>C ↔ <span>I/O</span></div><small>AVR128DB48 / INTERRUPTS</small></div></div><h3>AVR128DB48 Interface</h3><p>An AVR Assembly project using direct register control for GPIO and interrupts, keypad input processing, and LED output across PORTC and PORTD.</p><div class="tags"><span>AVR Assembly</span><span>Interrupts</span><span>GPIO</span></div></article>
-        <article class="project-card secondary-project reveal"><div class="project-topline"><span>05 / ALGORITHMS</span><span>COURSE PROJECT</span></div><div class="mini-art energy-art" aria-hidden="true"><svg viewBox="0 0 320 150" fill="none"><path d="M30 30h260v90H30zm45 0v90m45-90v90m45-90v90m45-90v90m45-90v90M30 75h260" stroke="#72e4e0" stroke-width="2"/><circle cx="52" cy="52" r="7" fill="#b8ff9c"/><path d="M52 52h69v46h92" stroke="#b8ff9c" stroke-width="3" fill="none"/></svg></div><h3>Maze Solver in C</h3><p>A 2026 programming project implementing breadth-first search and depth-first search, dynamic stacks, circular queues, maze generation, game mode, and command-line interaction.</p><div class="tags"><span>C</span><span>BFS / DFS</span><span>Data structures</span><span>Debugging</span></div></article>
-      </div>
-    </section>
-
     <section class="section-shell section-block skills-section" id="skills" aria-labelledby="skillsTitle">
-      <div class="section-heading reveal"><span class="section-index">03 / THE TOOLKIT</span><span class="section-line"></span><span class="section-aside">ALWAYS LEARNING</span></div>
+      <div class="section-heading reveal"><span class="section-index">04 / THE TOOLKIT</span><span class="section-line"></span><span class="section-aside">PRACTICE + FOUNDATIONS</span></div>
       <div class="skills-layout">
-        <div class="reveal"><p class="section-kicker">THE FOUNDATION</p><h2 id="skillsTitle">From electrons to <span>execution.</span></h2><p class="skills-subcopy">This isn't a list of things I've mastered. It's a snapshot of the technical foundation I'm actively developing—and the tools I'm learning to use with intention.</p><div class="skills-graphic" aria-hidden="true"><span class="sg-node">01</span><span class="sg-line"></span><span class="sg-node active">02</span><span class="sg-line"></span><span class="sg-node">03</span><p>LEARN → BUILD → TEST → IMPROVE</p></div></div>
+        <div class="reveal"><p class="section-kicker">TOOLS I'VE USED IN PROJECTS AND LABS</p><h2 id="skillsTitle">A growing <span>toolkit.</span></h2></div>
         <div class="skill-rows reveal">
-          <div class="skill-row"><span class="skill-number">01</span><div><h3>Programming</h3><p>C · C++ · MATLAB · AVR Assembly</p></div><span class="skill-arrow">↗</span></div>
-          <div class="skill-row"><span class="skill-number">02</span><div><h3>Embedded &amp; microcontrollers</h3><p>Arduino Uno R4 WiFi · ATmega4809 · AVR128DB48 · interrupts · timers · ADC · I²C · USART · GPIO · OLED/LCD interfaces</p></div><span class="skill-arrow">↗</span></div>
-          <div class="skill-row"><span class="skill-number">03</span><div><h3>Electrical engineering</h3><p>AC/DC analysis · phasors · analog/digital circuits · signals and systems · embedded controls · PCB design · hardware integration</p></div><span class="skill-arrow">↗</span></div>
-          <div class="skill-row"><span class="skill-number">04</span><div><h3>Design, software &amp; laboratory</h3><p>Fusion Electronics · LTspice · Arduino IDE · MATLAB · Git · GitHub · LaTeX · oscilloscopes · function generators · multimeters · soldering · fault isolation</p></div><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-number">01</span><div><h3>Hands-on projects &amp; lab</h3><p>Arduino and AVR microcontrollers · embedded C/C++ and AVR Assembly · GPIO, ADC, timers, interrupts, I²C · PCB layout and soldering · oscilloscope, multimeter, function generator · circuit debugging</p></div></div>
+          <div class="skill-row"><span class="skill-number">02</span><div><h3>Design &amp; development tools</h3><p>Fusion Electronics · LTspice · Arduino IDE · Git and GitHub · MATLAB · LaTeX</p></div></div>
+          <div class="skill-row"><span class="skill-number">03</span><div><h3>Academic foundations</h3><p>AC/DC circuit analysis · phasors · analog and digital circuits · signals and systems · embedded controls · power and energy systems</p></div></div>
         </div>
       </div>
     </section>
 
     <section class="section-shell section-block experience-section" id="experience" aria-labelledby="experienceTitle">
-      <div class="section-heading reveal"><span class="section-index">04 / BEYOND THE LAB</span><span class="section-line"></span><span class="section-aside">HOW I SHOW UP</span></div>
+      <div class="section-heading reveal"><span class="section-index">05 / BEYOND THE LAB</span><span class="section-line"></span><span class="section-aside">HOW I SHOW UP</span></div>
       <div class="experience-layout reveal">
         <div><p class="section-kicker">WORK + CHARACTER</p><h2 id="experienceTitle">Good engineering is also <span>about people.</span></h2></div>
         <div class="experience-content">
           <div class="experience-entry">
             <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–PRESENT</span><h3>Shake Shack</h3><p>Employee / Trainer · Selden, NY</p></div><div class="experience-badge">HIGH-VOLUME SERVICE</div></div>
-            <p>Process roughly 150–250+ customer orders per shift, coordinate with teams of 5–10, train coworkers, and complete quality and sanitation checks. Routine POS, equipment, and communication interruptions require clear communication and structured problem-solving.</p>
+            <p>Process roughly 150–250+ customer orders per shift and coordinate with teams of 5–10. Train approximately 25–30 coworkers, complete quality and sanitation checks, and help troubleshoot routine POS, equipment, or communication interruptions.</p>
           </div>
           <div class="experience-entry">
-            <div class="experience-role"><div><span class="meta-label">STARTED OCTOBER 2025 · END DATE TO CONFIRM</span><h3>First Class Valet</h3><p>Valet / Manager · Suffolk County, NY</p></div><div class="experience-badge">OPERATIONS / TRUST</div></div>
+            <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–DECEMBER 2025</span><h3>First Class Valet</h3><p>Valet / Manager · Suffolk County, NY</p></div><div class="experience-badge">OPERATIONS / TRUST</div></div>
             <p>Handled roughly 70–100+ vehicles per shift across more than 15 models, with key organization and recordkeeping. Coordinated arrivals and departures, supervised up to five employees, and supported roughly 200+ guest interactions during busy events, maintaining a zero-incident handling record during the documented period.</p>
           </div>
           <div class="experience-entry">
@@ -185,7 +236,7 @@
     </section>
 
     <section class="section-shell section-block education-section" id="education" aria-labelledby="educationTitle">
-      <div class="section-heading reveal"><span class="section-index">05 / EDUCATION</span><span class="section-line"></span><span class="section-aside">BUILDING THE FOUNDATION</span></div>
+      <div class="section-heading reveal"><span class="section-index">06 / EDUCATION</span><span class="section-line"></span><span class="section-aside">BUILDING THE FOUNDATION</span></div>
       <div class="education-layout reveal">
         <div><p class="section-kicker">STONY BROOK UNIVERSITY</p><h2 id="educationTitle">Electrical Engineering<span> / B.E.</span></h2></div>
         <div class="education-details">
@@ -206,6 +257,6 @@
   </main>
 
   <footer class="site-footer section-shell"><a class="footer-brand" href="#top">J<span>H</span><i>.</i></a><p>Designed like a circuit. Built around a person.</p><a href="#top">BACK TO TOP ↑</a></footer>
-  <noscript><div class="noscript-note">This page works without JavaScript; interactive signal switching and theme options require JavaScript.</div></noscript>
+  <noscript><div class="noscript-note">Project details expand natively. The mobile menu and theme switch require JavaScript.</div></noscript>
 </body>
 </html>
