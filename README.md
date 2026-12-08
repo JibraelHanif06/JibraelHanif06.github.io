@@ -23,16 +23,35 @@ Open `index.html` in a browser, or run `python -m http.server 8000` from the rep
 
 Edit copy and project details in `index.html`. Add only verified project links, status information, photos, and measurements. The IEMS repository is <https://github.com/JibraelHanif06/Smart-EV-Energy-Management-System>; its power values describe simulated demand, not physical power transfer.
 
-Add real project photos at the repository root (or in a documented subfolder) and reference them with relative paths. Provide descriptive `alt` text for informative images; mark decorative illustrations `aria-hidden="true"`. A revised résumé PDF can be added when ready; do not link the outdated résumé.
+The project area uses concise cards plus native `<details>` case-study panels. Keep that structure: a short overview should scan quickly, and deeper technical content should remain optional. New project statuses should distinguish completed, assembled, simulated, course, collaborative, and individual work.
+
+Add real project photos under `assets/projects/<project>/` and reference them with repository-relative paths. Each informative image needs descriptive `alt` text and, when useful, a visible caption. Do not add simulated measurements or placeholder technical images. Decorative illustrations must use `aria-hidden="true"` or be treated as purely CSS/SVG decoration.
 
 Update public contact details in both `index.html` and `contact.vcf`. The NFC profile card is designed to direct visitors to the portfolio; keep the deployed URL stable if it has been written to a tag.
 
+### Project evidence checklist
+
+- Label whether an image shows the physical build, a simulation, or a course exercise.
+- Retain the exact chip designation and distinguish design targets from measurements.
+- Keep IEMS demand values clearly identified as modeled inputs.
+- Do not describe collaborative work as exclusively individual work.
+- Before publishing a screenshot or result, confirm that it contains no private or unrelated data.
+
 ## NFC URL
 
-After confirming the deployed HTTPS address, write it as a URL/URI record with an NFC writing app and read the tag back to verify the stored address. Keep the tag writable while the project is being iterated. If a reader reports an unformatted tag, consult documentation for the exact installed NFC chip; avoid changing lock or password settings without understanding their effect.
+The confirmed NFC card chip is an NXP NT3H2211 NTAG I²C Plus 2K. Memory at page 03 should contain an initialized NDEF Capability Container before URL write and readback. A URL record can be programmed and read through an NFC writing app; keep the deployed HTTPS address stable and avoid lock or password operations until the final configuration is intentional.
 
 ## Accessibility and deployment
 
-The page includes semantic sections, a skip link, visible keyboard focus, native expandable project notes, responsive layouts, and reduced-motion support. Check keyboard navigation and narrow-screen layouts when changing the interface.
+The page includes semantic sections, a skip link, visible keyboard focus, native expandable project notes, responsive layouts, and reduced-motion support. `details` elements work without JavaScript. New links should use descriptive text, external links should open safely with `rel="noopener noreferrer"`, and interactive controls need names and visible focus styles.
+
+Before a change is published:
+
+1. Start a local server and preview desktop and mobile layouts.
+2. Test keyboard access through navigation, theme, copy-email, and project panels.
+3. Test the page with JavaScript disabled and with reduced motion enabled.
+4. Check all relative image and linked-file paths.
+5. Run a broken-link check for internal anchors and external repository links.
+6. Keep no public sensitive information in source or asset files.
 
 GitHub Pages serves this repository from the `main` branch and repository root. After approved changes are pushed, confirm the deployment and live URL in the repository's **Settings → Pages**.

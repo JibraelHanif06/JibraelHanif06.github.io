@@ -64,7 +64,7 @@
         <article class="hero-project hero-nfc">
           <div class="hero-project-label"><span>PHYSICAL ELECTRONICS</span><span>ASSEMBLED + ELECTRICALLY TESTED</span></div>
           <h2>NFC Pocket Profile PCB</h2>
-          <p>A custom two-layer board with an integrated NFC tag IC and antenna design. Its buzzer sounds when powered; phone detection and the intended portfolio link remain unverified.</p>
+          <p>I independently designed a two-layer NFC profile PCB, assembled it, and debugged its NT3H2211 NTAG I²C memory before successfully reading back the portfolio URL from an iPhone.</p>
           <a class="hero-secondary-link" href="#project-nfc">Explore the PCB project <span aria-hidden="true">↓</span></a>
         </article>
         <article class="hero-project hero-iems">
@@ -94,42 +94,47 @@
           <div class="featured-layout">
             <div class="project-copy">
               <h3>NFC Pocket Profile PCB<span class="project-title-spark">.</span></h3>
-              <p>A custom two-layer PCB designed in Fusion Electronics, with an integrated NFC tag IC and 13.56 MHz antenna design. The board is assembled and electrically tested; the buzzer sounds when powered. NFC detection and the intended portfolio link are not yet verified.</p>
-              <div class="tags"><span>Fusion Electronics</span><span>Two-layer PCB</span><span>NFC tag IC</span><span>Antenna layout</span><span>Assembly + testing</span></div>
+              <p>I designed and built this pocket-sized digital profile card to combine PCB layout, surface-mount assembly, and NFC data programming in one physical device. The final result includes a working externally powered buzzer and a verified URL readback through an iPhone.</p>
+              <div class="tags"><span>Fusion Electronics</span><span>Two-layer PCB</span><span>NXP NT3H2211</span><span>13.56 MHz antenna design</span><span>NFC Tools</span></div>
             </div>
             <div class="nfc-spec-panel" aria-label="NFC PCB design details">
               <div><span>DESIGN</span><strong>Two-layer PCB</strong></div>
-              <div><span>ANTENNA</span><strong>Integrated 13.56 MHz design</strong></div>
-              <div><span>TAG IC</span><strong>Part number pending BOM check</strong></div>
+              <div><span>ANTENNA</span><strong>13.56 MHz design target</strong></div>
+              <div><span>TAG IC</span><strong>NXP NT3H2211 NTAG I²C Plus 2K</strong></div>
               <div><span>BACKUP</span><strong>QR code</strong></div>
-              <small>Design frequency is not a measured resonance; no phone detection or URL write has been verified.</small>
+              <small>13.56 MHz is the antenna design target, not a measured resonance. The automatic iPhone tap-to-open experience has not been verified.</small>
             </div>
           </div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>Objective</h4><p>Connect a pocket-sized physical profile card to a digital portfolio while bringing PCB design, NFC, fabrication, and a protective sleeve together in one project.</p></div>
-              <div><h4>Design and build</h4><p>The workflow includes component selection, schematic capture, two-layer layout in Fusion Electronics, an integrated 13.56 MHz antenna design, fabrication, physical assembly, and a QR-code backup.</p></div>
-              <div><h4>Electrical testing</h4><p>Electrical testing was performed, and the installed buzzer sounds when powered. This does not establish that the buzzer responds to NFC activity.</p></div>
-              <div><h4>NFC verification</h4><p>Phone detection has not been attempted, and the portfolio URL has not been successfully written or verified. The exact NFC tag IC part number still needs BOM verification; antenna resonance has not been measured.</p></div>
-              <div><h4>Evidence to add</h4><p>Front and back PCB photos, schematic, board layout, BOM, and a phone demonstration after NFC writing and detection are verified.</p></div>
+              <div><h4>Problem</h4><p>I needed a compact physical card that could identify itself as an NFC tag while providing a reliable alternative for visitors who cannot read NFC. The design also had to account for a loop antenna, tag memory setup, assembly, and electrical testing.</p></div>
+              <div><h4>Design and assembly</h4><p>I independently completed component selection, schematic capture, two-layer layout in Autodesk Fusion Electronics, antenna placement for a 13.56 MHz design target, fabrication, QR-code inclusion, surface-mount assembly, and soldering.</p></div>
+              <div><h4>Electrical verification</h4><p>After assembly, I performed electrical testing and verified that the externally powered buzzer operates. This confirms buzzer power and operation; it does not mean the buzzer activates from NFC scanning.</p></div>
+              <div><h4>NFC debugging</h4><p>I used iPhone NFC Tools advanced commands to inspect the NT3H2211 memory and identify the chip from its GET_VERSION response. A raw-memory read identified an uninitialized NDEF Capability Container at memory page 03. I initialized the required container, confirmed the change by raw-memory readback, and then programmed the portfolio URL and successfully read it back.</p></div>
+              <div><h4>Engineering result</h4><p>The NT3H2211 is identified, the NDEF setup was initialized, the portfolio URL was programmed, and the stored address was read successfully with an iPhone. Antenna resonance and fully automatic tap-to-open behavior still require separate verification.</p></div>
             </div>
           </details>
-          <div class="project-footer"><span>PCB design → assembly → test</span><a href="#contact">Ask me about the build <span aria-hidden="true">↗</span></a></div>
+          <ol class="process-timeline" aria-label="NFC PCB engineering process">
+            <li><span>01</span><strong>Design</strong></li><li><span>02</span><strong>Layout</strong></li><li><span>03</span><strong>Assembly</strong></li><li><span>04</span><strong>Electrical test</strong></li><li><span>05</span><strong>NFC debugging</strong></li><li><span>06</span><strong>URL readback</strong></li>
+          </ol>
+          <div class="project-footer"><span>Individual hardware project · evidence-backed NFC verification</span><a href="#contact">Ask me about the build <span aria-hidden="true">↗</span></a></div>
         </article>
 
         <article class="project-card secondary-project project-card-iems reveal" id="project-iems">
           <div class="project-topline"><span>SOFTWARE / ENERGY</span><span>CODE + SIMULATION</span></div>
           <div class="mini-art iems-art" aria-hidden="true"><span>SIMULATED INPUTS</span><strong>PRIORITY CONTROL</strong><span>GRID SCENARIOS</span></div>
           <h3>Intelligent Energy Management System</h3>
-          <p>Independently programmed C++ controller software for an Arduino Uno R4 WiFi, evaluated with simulated solar generation, battery thresholds, facility and EV demand, and grid scenarios. Up to 3,000 W is simulated demand; no physical power-transfer testing was performed.</p>
-          <div class="tags"><span>Arduino Uno R4 WiFi</span><span>C++</span><span>Priority logic</span><span>Battery thresholds</span></div>
+          <p>I independently programmed an Arduino-targeted C++ controller that prioritizes modeled facility and EV loads from simulated solar, battery, and grid conditions. The 3,000 W EV figure is modeled demand, not verified physical power transfer.</p>
+          <div class="tags"><span>Arduino Uno R4 WiFi</span><span>C++</span><span>Priority allocation</span><span>Battery thresholds</span><span>OLED status</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>Objective</h4><p>Explore how a controller can allocate modeled energy among facility loads and EV charging as solar availability, battery state, and grid conditions change.</p></div>
-              <div><h4>Control decisions</h4><p>The code models priority-based demand allocation, configurable battery reserve and critical charge thresholds, and emergency behavior that favors essential loads during simulated grid outages.</p></div>
-              <div><h4>Implementation and limits</h4><p>The Arduino-targeted C++ project includes ADC-input and 128×64 I²C OLED software paths and nonblocking <code>millis()</code> timing. This is code and simulation only: no installed facility system, physical power transfer, or physical power-system testing is claimed.</p></div>
+              <div><h4>Problem</h4><p>The control problem was deciding which modeled loads to serve as solar output, battery charge, facility demand, EV demand, and grid availability changed. The software needed to keep essential supply behavior understandable while avoiding blocking delays.</p></div>
+              <div><h4>Control approach</h4><p>The implementation evaluates configured battery reserve and critical-charge thresholds, simulated grid state, facility demand, and EV demand. It applies priority-based allocation, reduces or blocks lower-priority EV charging when resources are limited, and changes behavior during modeled outages.</p></div>
+              <div><h4>Embedded implementation</h4><p>I implemented the controller in C++ for Arduino Uno R4 WiFi, including ADC-input and 128×64 I²C OLED paths and nonblocking <code>millis()</code>-based timing. Status and measured inputs remain software representations of the simulated system.</p></div>
+              <div><h4>System boundary</h4><p>This is a software and simulation project. No physical solar array, battery, grid tie, EVSE, or facility load was controlled or tested. A maximum 3,000 W EV charging value is a modeled input used to exercise allocation logic.</p></div>
+              <div><h4>Future evidence</h4><p>Useful additions would be a control-flow diagram, representative scenario table, software test output, and a concise explanation of each threshold and priority rule.</p></div>
             </div>
           </details>
           <p class="project-link"><a href="https://github.com/JibraelHanif06/Smart-EV-Energy-Management-System" target="_blank" rel="noopener noreferrer">Browse the project source <span aria-hidden="true">↗</span></a></p>
@@ -139,13 +144,14 @@
           <div class="project-topline"><span>EMBEDDED SYSTEMS</span><span>COMPLETED · PARTNER PROJECT</span></div>
           <div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>12<span>:</span>48<span class="clock-sec">:06</span></div><small>ATMEGA4809 / 2024</small></div></div>
           <h3>ATmega4809 Digital Clock</h3>
-          <p>A collaborative clock project with stopwatch, timer, buzzer/SOS, ADC features, and physical display and control interfaces.</p>
+          <p>This collaborative ATmega4809 lab project implemented clock, stopwatch, timer, buzzer/SOS, ADC, display, and control functions. I distinguish my own assembly, soldering, C programming, calculations, and debug work from the team's shared implementation.</p>
           <div class="tags"><span>Embedded C</span><span>ATmega4809</span><span>Lab debugging</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>My contribution</h4><p>This was collaborative work. Contributions included hardware assembly, soldering, some embedded C programming, and calculations.</p></div>
-              <div><h4>Build and debug</h4><p>Clock, stopwatch, timer, buzzer/SOS, ADC-related features, and physical controls were part of the project. Testing and debugging used an oscilloscope, multimeter, function generator, and LTspice.</p></div>
+              <div><h4>My contribution</h4><p>I contributed to hardware assembly and soldering, embedded C programming, calculations, and physical system checks. This was a partner project; the other team member's responsibilities are not attributed to me.</p></div>
+              <div><h4>System behavior</h4><p>The shared system included a running clock, stopwatch, countdown timer, buzzer/SOS output, ADC-related features, and physical display/control interfaces. The work required wiring separate inputs and outputs into a coherent embedded state flow.</p></div>
+              <div><h4>Debugging</h4><p>I used an oscilloscope, multimeter, function generator, and LTspice to inspect hardware behavior and resolve circuit and timing issues. A complete project report or photos would provide stronger evidence of the final verification.</p></div>
             </div>
           </details>
         </article>
@@ -154,12 +160,13 @@
           <div class="project-topline"><span>REGISTER-LEVEL I/O</span><span>COURSE PROJECT</span></div>
           <div class="mini-art digital-art" aria-hidden="true"><div class="clock-frame"><div>AVR <span>I/O</span></div><small>PORTC / PORTD</small></div></div>
           <h3>AVR128DB48 Exercises</h3>
-          <p>Microcontroller programming exercises involving wiring, digital logic, and communication.</p>
+          <p>A series of AVR128DB48 course exercises used register-level I/O and peripheral setup to connect software decisions to LEDs, switches, and communication behavior. The work reinforced hardware timing, digital logic, and debugging at the microcontroller register level.</p>
           <div class="tags"><span>AVR128DB48</span><span>Programming</span><span>Logic + communication</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>Course exercises</h4><p>Worked with microcontroller programming, wiring, logic, and communication exercises using the AVR128DB48.</p></div>
+              <div><h4>Course exercises</h4><p>I programmed the AVR128DB48, configured ports and register-level input/output, interfaced digital signals and peripherals, and traced communication and logic behavior through wiring and software.</p></div>
+              <div><h4>What it demonstrated</h4><p>The exercises developed practical understanding of how source code maps to GPIO and peripheral registers, how hardware assumptions affect software behavior, and how to isolate wiring, logic, or configuration faults.</p></div>
             </div>
           </details>
         </article>
@@ -168,13 +175,15 @@
           <div class="project-topline"><span>SOFTWARE / DATA STRUCTURES</span><span>COURSE PROJECT</span></div>
           <div class="mini-art energy-art" aria-hidden="true"><svg viewBox="0 0 320 150" fill="none"><path d="M30 30h260v90H30zm45 0v90m45-90v90m45-90v90m45-90v90m45-90v90M30 75h260" stroke="#72e4e0" stroke-width="2"/><circle cx="52" cy="52" r="7" fill="#b8ff9c"/><path d="M52 52h69v46h92" stroke="#b8ff9c" stroke-width="3" fill="none"/></svg></div>
           <h3>Maze Solver in C</h3>
-          <p>Independently programmed in C using BFS, DFS, queues, stacks, and related maze-generation and command-line functionality.</p>
+          <p>I independently developed a C maze generator and solver with breadth-first and depth-first search modes. The program combines dynamic memory management, a circular queue, a dynamically allocated stack, interactive play, and command-line maze operations.</p>
           <div class="tags"><span>C</span><span>BFS / DFS</span><span>Dynamic memory</span></div>
           <details class="project-details">
             <summary>Open engineering notes</summary>
             <div class="case-study">
-              <div><h4>Implementation</h4><p>Includes breadth-first search (BFS), depth-first search (DFS), a circular queue, a dynamically allocated stack, maze generation, game mode, command-line interaction, and pointer-based memory management.</p></div>
-              <div><h4>Algorithm choice</h4><p>For an unweighted maze, BFS explores paths by distance and can return a shortest path. DFS explores a branch before backtracking, so it does not guarantee the shortest route.</p></div>
+              <div><h4>Data structures</h4><p>BFS uses a circular queue to explore grid positions in distance order. DFS uses a dynamically allocated stack to follow branches and backtrack. Both approaches required careful coordinate handling and memory-safe updates to visited positions.</p></div>
+              <div><h4>Program modes</h4><p>The program includes maze generation, BFS and DFS solving, interactive game mode, and command-line input for selecting behavior. Pointer-based allocation is used for working structures rather than assuming a fixed maze size.</p></div>
+              <div><h4>Algorithm trade-offs</h4><p>In an unweighted grid, BFS explores equally weighted moves by increasing distance and can return a shortest path. DFS reaches a complete route by branch exploration, but it does not guarantee that route is shortest. BFS generally has broader memory use, while DFS stack usage follows the explored branch and backtracking state.</p></div>
+              <div><h4>Testing and robustness</h4><p>I tested maze and solver paths through command-line execution and interactive use. Larger mazes increase queue or stack and visited-state memory; safe allocation, bounds checks, and input handling are therefore important for scaling and error handling.</p></div>
             </div>
           </details>
         </article>
@@ -182,7 +191,14 @@
         <article class="project-card secondary-project reveal" id="project-ge-simulation">
           <div class="project-topline"><span>VIRTUAL JOB SIMULATION</span><span>COMPLETED</span></div>
           <h3>GE Aerospace Job Simulation</h3>
-          <p>Completed a virtual engineering job simulation. The exact program title, issuer, and completion date are not listed pending verification.</p>
+          <p>I completed a GE Aerospace virtual job simulation. The program title, issuer record, modules, and completion date remain to be verified before I add any role-specific tasks or a credential claim.</p>
+          <details class="project-details">
+            <summary>Open evidence note</summary>
+            <div class="case-study">
+              <div><h4>Status</h4><p>Completed virtual simulation. It is presented accurately as an educational experience, not employment with GE Aerospace.</p></div>
+              <div><h4>Missing details</h4><p>Do not infer the exact program name, technical modules, tasks, or certificate details until the issuing platform or a personal certificate record is available.</p></div>
+            </div>
+          </details>
         </article>
       </div>
     </section>
@@ -210,17 +226,35 @@
       <div class="experience-layout reveal"><div class="experience-content">
           <div class="experience-entry">
             <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–PRESENT</span><h3>Shake Shack</h3><p>Cross Trainer · Selden, NY</p></div></div>
-            <p class="experience-progression">Progression: Team Member → Trainer → Cross Trainer</p>
-            <p>As Cross Trainer, process roughly 150–250+ customer orders per shift, coordinate with teams of 5–10, and have trained approximately 25–30 employees. Also complete quality and sanitation checks and help troubleshoot routine POS, equipment, or communication interruptions.</p>
+            <p class="experience-progression"><strong>Progression:</strong> Team Member → Trainer → Cross Trainer</p>
+            <p>At the fast-paced front of operations, I process roughly 150–250+ customer orders in a typical shift and coordinate my part of the service flow with teams of about 5–10 people.</p>
+            <ul class="contribution-list">
+              <li>Train and coach approximately 25–30 coworkers across station responsibilities and service expectations.</li>
+              <li>Coordinate quality, sanitation, and order details so teammates can resolve issues before they affect the next customer.</li>
+              <li>Support routine POS, equipment, and communication interruptions while keeping the shift organized.</li>
+              <li>Move between roles when volume or staffing requires it, using the progression from team member to trainer to cross trainer.</li>
+            </ul>
           </div>
           <div class="experience-entry">
             <div class="experience-role"><div><span class="meta-label">OCTOBER 2025–AUGUST 2026</span><h3>First Class Valet</h3><p>Valet · Suffolk County, NY</p></div></div>
-            <p>Handled roughly 70–100+ vehicles per shift, organized keys and records, coordinated arrivals and departures, and supervised up to five valets.</p>
+            <p>I managed vehicle flow and accountability in an environment where accuracy and timing directly affect safety and customer service.</p>
+            <ul class="contribution-list">
+              <li>Handled roughly 70–100+ vehicles per shift while coordinating arrivals, departures, and delivery order.</li>
+              <li>Maintained accurate key and vehicle records to prevent lost or mismatched handoffs.</li>
+              <li>Supervised or coordinated up to five valets during busy periods without losing attention to detail.</li>
+              <li>Prioritized vehicle organization and communication under pressure to reduce avoidable delays and risk.</li>
+            </ul>
           </div>
           <div class="experience-entry">
             <div class="experience-role"><div><span class="meta-label">APRIL 2022–OCTOBER 2025</span><h3>Jefferson's Ferry Life Plan Community</h3><p>Expeditor · South Setauket, NY</p></div></div>
-            <p class="experience-progression">Progression: Busser → Marketplace → Waiter → Runner → Expeditor</p>
-            <p>As Expeditor, coordinated dining and kitchen teams, checked order and dietary accuracy, and took on greater responsibility across service roles.</p>
+            <p class="experience-progression"><strong>Progression:</strong> Busser → Marketplace → Waiter → Runner → Expeditor</p>
+            <p>Advancing through five responsibilities gave me a working view of both the dining room and kitchen side of time-sensitive service.</p>
+            <ul class="contribution-list">
+              <li>As Expeditor, synchronized dining-room and kitchen communication so orders moved through each stage in the correct sequence.</li>
+              <li>Checked order details and dietary accuracy before service rather than leaving corrections until after a meal was delivered.</li>
+              <li>Used experience across prior roles to anticipate bottlenecks and redistribute attention when the service pace changed.</li>
+              <li>Built reliability through repeated shift coordination, prioritization, and responsibility for accurate handoffs.</li>
+            </ul>
           </div>
       </div></div>
     </section>
