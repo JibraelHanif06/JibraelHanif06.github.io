@@ -25,7 +25,7 @@
   const closeMenu = () => { nav?.classList.remove('is-open'); menu?.setAttribute('aria-expanded','false'); menu?.setAttribute('aria-label','Open menu'); };
   menu?.addEventListener('click', () => { const open = !nav?.classList.contains('is-open'); nav?.classList.toggle('is-open', open); menu?.setAttribute('aria-expanded', String(open)); menu?.setAttribute('aria-label',open ? 'Close menu':'Open menu'); });
   $$('#primaryNav a').forEach(link => link.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', evt => { if (evt.key === 'Escape') closeMenu(); });
+  document.addEventListener('keydown', evt => { if (evt.key === 'Escape' && nav?.classList.contains('is-open')) { closeMenu(); menu?.focus(); } });
 
   // Scroll indicator, throttled to animation frames.
   const bar = $('#scrollBar'); let scheduled = false;
@@ -41,6 +41,6 @@
 
   // Copy email only on user action; contact link still works without clipboard access.
   const copy = $('#copyEmail'); const status = $('#copyStatus');
-  copy?.addEventListener('click', async () => { try { await navigator.clipboard.writeText('jibrael.hanif@stonybrook.edu'); copy.textContent = 'COPIED'; status.textContent = 'EMAIL COPIED ✓'; window.setTimeout(() => {copy.textContent='COPY';status.textContent='TAP / CLICK / CONNECT';},2300); } catch (_) { status.textContent = 'SELECT THE ADDRESS TO COPY'; }});
+  copy?.addEventListener('click', async () => { try { await navigator.clipboard.writeText('jibrael.hanif@stonybrook.edu'); copy.textContent = 'COPIED'; status.textContent = 'EMAIL COPIED'; window.setTimeout(() => {copy.textContent='COPY';status.textContent='EMAIL / PHONE / GITHUB / LINKEDIN';},2300); } catch (_) { status.textContent = 'SELECT THE ADDRESS TO COPY'; }});
   const year = $('#year'); if (year) year.textContent = String(new Date().getFullYear());
 })();
